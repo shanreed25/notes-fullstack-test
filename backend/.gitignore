@@ -1,0 +1,5 @@
+# Installed packages: anyone can recreate this folder with "npm install"
+node_modules
+
+# Secrets: database password, JWT secret, GitHub client secret
+.env
