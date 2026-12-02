@@ -8,11 +8,17 @@ import routes from "./routes/index.js";
 const app = express();
 const PORT = process.env.PORT || 3001;
 
-const corsOptions = {
-    origin: 'http://localhost:5173'
+// const corsOptions = {
+//     origin: process.env.ORIGIN
+// }
+
+let corsOptions = {
+  origin: process.env.CLIENT_ORIGIN
 }
 
 app.use(cors(corsOptions))
+
+// app.use(cors())
  
 app.use(express.json());
  
